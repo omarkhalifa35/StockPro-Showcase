@@ -18,17 +18,21 @@ Modern inventory management system for Windows, built with C# WinForms and SQL S
 ### Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
-### Settings
-![Settings](screenshots/settings.png)
-
 ### Projects
 ![Projects](screenshots/projects.png)
+
+### Stock
+![Stock](screenshots/stock.png)
 
 ### Reports
 ![Reports](screenshots/reports.png)
 
-### Stock
-![Stock](screenshots/stock.png)
+### Settings
+![Settings](screenshots/settings.png)
+
+
+
+
 
 ## Tech Stack
 C# / .NET 8 (Windows Forms) · SQL Server 2019
